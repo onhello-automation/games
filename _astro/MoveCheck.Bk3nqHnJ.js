@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime.CoNu3EF9.js";var t={moveCheck:`_moveCheck_m413t_1`},n=e();function r({isRight:e,wrongText:r}){let i=``;return e!==void 0&&(i=e?`✓ Right move`:`✗ ${r}`),(0,n.jsx)(`p`,{"aria-live":`polite`,className:t.moveCheck,"data-right":e,children:i})}export{r as t};
