@@ -1,0 +1,1 @@
+var e=[`casual`,`expert`];function t(e){return`${`/games/`.replace(/\/$/,``)}/${e.replace(/^\//,``)}`}function n(e,n){let r=t(`${e}/`);return n===void 0?r:`${r}?difficulty=${n}`}export{t as n,e as r,n as t};

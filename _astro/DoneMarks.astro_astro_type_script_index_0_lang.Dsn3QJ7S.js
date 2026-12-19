@@ -1,0 +1,1 @@
+import{n as e}from"./daily.C843y8JJ.js";import{t}from"./pageReturn.Cu-Jx2x5.js";import{t as n}from"./stats.mn0Gf-Ec.js";import{t as r}from"./storage.ydRQaV1s.js";var i=new n(r());function a(){let t=e();for(let e of document.querySelectorAll(`[data-done-mark]`)){let{difficulty:n,game:r}=e.dataset;e.hidden=i.find(r,n,t)===void 0}}a(),t(a);

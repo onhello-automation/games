@@ -1,0 +1,1 @@
+function e(e){document.addEventListener(`visibilitychange`,()=>{document.visibilityState===`visible`&&e()}),window.addEventListener(`pageshow`,t=>{t.persisted&&e()})}export{e as t};
