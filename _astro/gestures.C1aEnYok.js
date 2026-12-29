@@ -1,0 +1,1 @@
+function e(e,t){return Math.atan2(e.y-t.y,t.x-e.x)*180/Math.PI}function t(e,t){let n=((t-e)%360+360)%360;return n>180?n-360:n}function n(e,t){let n=e+t;return n>=60?{dragged:n-90,turn:1}:n<=-60?{dragged:n+90,turn:-1}:{dragged:n,turn:0}}function r(e,t){return Math.hypot(e.x-t.x,e.y-t.y)}export{e as i,t as n,r,n as t};

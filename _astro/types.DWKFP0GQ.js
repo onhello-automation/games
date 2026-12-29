@@ -1,0 +1,1 @@
+var e=[`casual`,`expert`];export{e as t};

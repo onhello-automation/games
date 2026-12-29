@@ -1,0 +1,1 @@
+function e(e,t){return`row ${Math.floor(t/e)+1}, column ${t%e+1}`}export{e as t};
